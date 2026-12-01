@@ -21,6 +21,8 @@
 
 ## 開發規範
 
+- 只有在使用者主動要求時，才新增或編輯 CHANGELOG
+
 ### JavaScript / TypeScript
 
 - 優先使用專案既有的 Node.js 版本設定與套件管理器
