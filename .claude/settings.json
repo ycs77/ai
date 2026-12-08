@@ -9,54 +9,8 @@
     "pr": ""
   },
   "includeGitInstructions": false,
-  "permissions": {
-    "allow": [
-      "Read",
-      "Edit",
-      "WebSearch",
-      "Bash(ls *)",
-      "Bash(cat *)",
-      "Bash(pwd)",
-      "Bash(echo *)"
-    ],
-    "deny": [
-      "Bash(rm -rf *)",
-      "Bash(rm -rf ./*)",
-      "Bash(rm -r *)",
-      "Bash(rm -r ./*)",
-      "Bash(sudo *)",
-      "Bash(cat *env*)",
-      "Bash(cat *secret*)",
-      "Bash(cat *credential*)",
-      "Bash(cat *.pem)",
-      "Bash(cat *.key)",
-      "Read(.env)",
-      "Read(.env.local)",
-      "Read(.env.*.local)",
-      "Read(.env.production)",
-      "Read(.env.development)",
-      "Read(.env.staging)",
-      "Read(.env.test)",
-      "Read(.env.ci)",
-      "Edit(.env)",
-      "Edit(.env.local)",
-      "Edit(.env.*.local)",
-      "Edit(.env.production)",
-      "Edit(.env.development)",
-      "Edit(.env.staging)",
-      "Edit(.env.test)",
-      "Edit(.env.ci)",
-      "Read(secrets/**)",
-      "Read(**/*credential*)",
-      "Read(**/*secret*)",
-      "Read(**/*token*)",
-      "Read(**/*.pem)",
-      "Read(**/*.key)"
-    ]
-  },
   "autoUpdatesChannel": "stable",
   "autoMemoryEnabled": false,
-  "model": "opus",
-  "outputStyle": "Iroha",
-  "tui": "default"
+  "theme": "auto",
+  "tui": "fullscreen"
 }
