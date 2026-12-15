@@ -6,7 +6,7 @@ Uses [Herdr](INSTALL_HERDR.md) for multi-agent orchestration.
 
 | Role | Subscription | Model |
 | ---- | ------------ | ----- |
-| `orchestrator` | ChatGPT | Sol |
+| `orchestrator` | ChatGPT | Astra |
 | `plan` | Google AI | Neon |
-| `build` | ChatGPT | Sol |
-| `review` | Google AI | Argon |
+| `build` | ChatGPT | Astra |
+| `review` | Google AI | Neon |
