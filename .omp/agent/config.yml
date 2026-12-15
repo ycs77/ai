@@ -5,14 +5,12 @@ modelRoles:
   default: openai-codex/gpt-6.1-sol:medium
   smol: openai-codex/gpt-6-luna:low
   slow: openai-codex/gpt-6.1-sol:high
-  # advisor: opencode-zen/claude-opus-5-5
 modelPresets:
   1-gpt-sol:
     modelRoles:
       default: openai-codex/gpt-6.1-sol:medium
       smol: openai-codex/gpt-6-luna:low
       slow: openai-codex/gpt-6.1-sol:high
-      # advisor: opencode-zen/claude-opus-5-5
   2-gpt-luna:
     modelRoles:
       default: openai-codex/gpt-6-luna:high
@@ -37,8 +35,6 @@ modelPresets:
   7-kimi:
     modelRoles:
       default: opencode-go/kimi-k3
-# advisor:
-#   enabled: true
 symbolPreset: unicode
 
 # Theme
