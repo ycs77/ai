@@ -1,17 +1,6 @@
 # Install Herdr
 
-For Bash:
-
-```bash
-curl -fsSL https://herdr.dev/install.sh | sh
-```
-
-Install agent integrations:
-
-```bash
-herdr integration install omp
-herdr integration install codex
-```
+Install from install script or mise.
 
 Install agent skill for Herdr:
 

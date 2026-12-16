@@ -1,18 +1,12 @@
 # Install Claude Code
 
-For Bash (Linux/macOS):
-
-```bash
-curl -fsSL https://claude.ai/install.sh | bash
-```
-
-For PowerShell (Windows):
-
-```powershell
-irm https://claude.ai/install.ps1 | iex
-```
+Install from install script or mise.
 
 Next, set the `CLAUDE_CODE_GIT_BASH_PATH` environment variable to the location of your Git Bash executable, which is usually `C:\Program Files\git\bin\bash.exe`.
+
+```powershell
+setx CLAUDE_CODE_GIT_BASH_PATH "C:\Program Files\git\bin\bash.exe"
+```
 
 ## Setup Claude Code Status Line
 
