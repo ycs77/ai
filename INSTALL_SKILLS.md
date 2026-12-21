@@ -9,6 +9,8 @@ npx -y skills add ycs77/skills -g \
 npx -y skills add nutlope/hallmark -g -a codex -y
 npx -y skills add danyuchn/iso-24495-skill -g -a codex -y
 npx -y skills add tw93/kami -g -a codex -y
+npx -y skills add herdrdev/herdr -g -a codex -s herdr -y
+npx -y skills add stablyai/orca -g -a codex -s orca-cli -s orchestration -s orca-computer-use -y
 
 npx -y @aiforui/install@latest \
   --token=abc.def \
@@ -61,7 +63,6 @@ npx -y @aiforui/install@latest \
   # emil-component-design \
   # emil-writing-skills \
 mv ~/.claude/skills/emil-* ~/.agents/skills/
-
 ```
 
 Link the skills directory to support the Gemini agent:
