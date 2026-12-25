@@ -48,8 +48,3 @@ update:
 dev:
   autoqa: false
   autoqaConsent: denied
-
-bash:
-  patterns:
-    - match: "git commit *"
-      approval: prompt
