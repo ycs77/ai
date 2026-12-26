@@ -5,24 +5,24 @@ modelRoles:
   default: openai-codex/gpt-6.3-astra:medium
   smol: openai-codex/gpt-6-luna:low
   slow: openai-codex/gpt-6.3-astra:high
+modelPreset: 1-gpt
 modelPresets:
   1-gpt:
     modelRoles:
       default: openai-codex/gpt-6.3-astra:medium
       smol: openai-codex/gpt-6-luna:low
       slow: openai-codex/gpt-6.3-astra:high
-  2-gpt-luna:
+  2-claude:
     modelRoles:
-      default: openai-codex/gpt-6-luna:high
-  3-gemini3:
-    modelRoles:
-      default: opencode-zen/gemini-3.8-flash:medium
-  4-glm:
+      default: anthropic/claude-opus-5-6:medium
+      smol: anthropic/claude-haiku-5-5:low
+      slow: anthropic/claude-opus-5-6:high
+  3-glm:
     modelRoles:
       default: opencode-go/glm-5.3:high
       smol: opencode-go/glm-5.3-flash:low
       slow: opencode-go/glm-5.3:max
-  5-kimi:
+  4-kimi:
     modelRoles:
       default: opencode-go/kimi-k3
 symbolPreset: unicode
