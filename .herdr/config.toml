@@ -1,0 +1,11 @@
+onboarding = false
+
+[ui.sound]
+enabled = false
+
+[ui.toast]
+delivery = "off"
+
+# [terminal]
+# default_shell = "C:\\Program Files\\Git\\bin\\bash.exe"
+# shell_mode = "login"

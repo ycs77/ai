@@ -1,0 +1,6 @@
+{
+  "terminal.fontSize": 18,
+  "agents.defaultAgent": "omp",
+  "agents.openAs": "chat",
+  "terminal.shortcutPriority": "terminal"
+}

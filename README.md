@@ -15,8 +15,8 @@ Refernce the [INSTALLATION.md](INSTALLATION.md) file for install general AI tool
 
 ## ADE
 
-- herdr
-- Orca
+- `.herdr/config.toml` => `%APPDATA%\herdr\config.toml`
+- `.orca/settings.json` => `%USERPROFILE%\.orca\settings.json`
 
 ## Skills
 
@@ -32,12 +32,6 @@ See [ycs77/skills](https://github.com/ycs77/skills).
 
 - [`.omp/agent/config.yml`](.omp/agent/config.yml) - Configuration for omp
 
-Used omp plugins:
-
-| Repository | Installed Plugins |
-| ---------- | ----------------- |
-| [ycs77/omp-notifications](https://github.com/ycs77/omp-notifications) | `notification-basic-win` |
-
 ## Codex
 
 - [`.codex/config.toml`](.codex/config.toml) - Configuration for Codex CLI
@@ -47,11 +41,14 @@ Used omp plugins:
 - [`.claude/settings.json`](.claude/settings.json) - Configuration for Claude Code
 - [`.claude/output-styles`](.claude/output-styles) - Custom output styles for Claude Code responses
 
-Used Claude Code plugins:
+## AI Notification Plugins
 
 | Repository | Installed Plugins |
 | ---------- | ----------------- |
 | [ycs77/claude-code-notifications](https://github.com/ycs77/claude-code-notifications) | `notification-basic-win` |
+| [ycs77/codex-notifications](https://github.com/ycs77/codex-notifications) | `notification-basic-win` |
+| [ycs77/omp-notifications](https://github.com/ycs77/omp-notifications) | `notification-basic-win` |
+| [ycs77/agy-notifications](https://github.com/ycs77/agy-notifications) | `notification-basic-win` |
 
 ## Curated List
 
