@@ -12,9 +12,10 @@ npx -y skills add tw93/kami -g -a codex -y
 npx -y skills add herdrdev/herdr -g -a codex -s herdr -y
 npx -y skills add stablyai/orca -g -a codex -s orca-cli -s orchestration -s orca-computer-use -y
 
+# AI for UI Skills installer
+# only select `Claude Code` option
 npx -y @aiforui/install@latest \
   --token=abc.def \
-  emil-animate \
   emil-animation-vocabulary \
   emil-apple-design \
   emil-ask-emil \
@@ -30,14 +31,13 @@ npx -y @aiforui/install@latest \
   emil-design-system-setup \
   emil-design-vocabulary \
   emil-engineering-vocabulary \
-  emil-find-animation-opportunities \
+  emil-find-me-a-prompt \
   emil-fix-layout-shift \
   emil-forms-and-inputs \
   emil-gestures \
   emil-get-creative \
   emil-improve-animations \
   emil-interaction-details \
-  emil-interrupt-ui \
   emil-kitchen-sink \
   emil-learn-taste \
   emil-mobile-native \
@@ -47,8 +47,6 @@ npx -y @aiforui/install@latest \
   emil-prep-for-prod \
   emil-product-thinking \
   emil-prototype \
-  emil-remove-animations \
-  emil-review-animations \
   emil-surfaces \
   emil-touch-and-accessibility \
   emil-typography \
